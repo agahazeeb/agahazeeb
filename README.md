@@ -51,4 +51,4 @@
 ---
 
 ## 📫 Connect with Me
-- **LinkedIn:** [@agahazeeb] (www.linkedin.com/in/agahazeeb)
+- **LinkedIn:** (www.linkedin.com/in/agahazeeb)
